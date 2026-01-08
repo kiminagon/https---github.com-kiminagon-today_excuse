@@ -1,0 +1,64 @@
+/* [project]/today_excuse/app/globals.css [app-client] (css) */
+body {
+  color: #333;
+  background: #f6f6f6;
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont;
+}
+
+.header {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 16px;
+}
+
+.header a {
+  color: #333;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.container {
+  text-align: center;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.buttonGroup {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 24px;
+  display: flex;
+}
+
+button {
+  color: #fff;
+  cursor: pointer;
+  background: #333;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+}
+
+button:hover {
+  opacity: .85;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  justify-content: center;
+  align-items: center;
+  min-height: 80px;
+  margin-top: 32px;
+  padding: 24px;
+  display: flex;
+}
+
+.loading {
+  opacity: .7;
+}
+
+/*# sourceMappingURL=today_excuse_app_globals_0e4d6948.css.map*/

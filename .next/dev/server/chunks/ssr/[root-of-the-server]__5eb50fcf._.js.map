@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///Users/kiminagon/today_excuse/app/page.jsx"],"sourcesContent":["import { useRouter } from \"next/navigation\";\n\nexport default function Home() {\n  const router = useRouter();\n\n  const handleClick = (style) => {\n    localStorage.setItem(\"style\", style);\n    router.push(\"/result\");\n  };\n\n  return (\n    <div className=\"container\">\n      <h1>今日の言い訳</h1>\n      <p>今日は、どう言い訳しますか？</p>\n\n      <div className=\"buttonGroup\">\n        <button onClick={() => handleClick(\"logical\")}>\n          論理的に言い訳する\n        </button>\n        <button onClick={() => handleClick(\"vague\")}>\n          ふんわり言い訳する\n        </button>\n        <button onClick={() => handleClick(\"overthink\")}>\n          無駄に考えすぎる\n        </button>\n      </div>\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;;AAAA;AAAA;;;AAEe,SAAS;IACtB,MAAM,SAAS,IAAA,kNAAS;IAExB,MAAM,cAAc,CAAC;QACnB,aAAa,OAAO,CAAC,SAAS;QAC9B,OAAO,IAAI,CAAC;IACd;IAEA,qBACE,8PAAC;QAAI,WAAU;;0BACb,8PAAC;0BAAG;;;;;;0BACJ,8PAAC;0BAAE;;;;;;0BAEH,8PAAC;gBAAI,WAAU;;kCACb,8PAAC;wBAAO,SAAS,IAAM,YAAY;kCAAY;;;;;;kCAG/C,8PAAC;wBAAO,SAAS,IAAM,YAAY;kCAAU;;;;;;kCAG7C,8PAAC;wBAAO,SAAS,IAAM,YAAY;kCAAc;;;;;;;;;;;;;;;;;;AAMzD"}}]
+}

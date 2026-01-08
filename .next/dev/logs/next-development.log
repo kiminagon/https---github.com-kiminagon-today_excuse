@@ -1,0 +1,215 @@
+[00:00:01.547] Server  LOG     ✓ Ready in 1330ms
+[00:01:50.380] Server  ERROR   ⨯ ./today_excuse/app/generate/page.jsx:9:30
+Parsing ecmascript source code failed
+   7 |   const router = useRouter();
+   8 |
+>  9 |   const handleClick = (target: string) => {
+     |                              ^
+  10 |     localStorage.setItem("target", target);
+  11 |     router.push("/result");
+  12 |   };
+
+Expected ',', got ':'
+
+
+[00:01:50.507] Browser ERROR   ./today_excuse/app/generate/page.jsx:9:30
+Parsing ecmascript source code failed
+   7 |   const router = useRouter();
+   8 |
+>  9 |   const handleClick = (target: string) => {
+     |                              ^
+  10 |     localStorage.setItem("target", target);
+  11 |     router.push("/result");
+  12 |   };
+
+Expected ',', got ':'
+[00:01:50.839] Browser ERROR   ./today_excuse/app/generate/page.jsx:9:30
+Parsing ecmascript source code failed
+   7 |   const router = useRouter();
+   8 |
+>  9 |   const handleClick = (target: string) => {
+     |                              ^
+  10 |     localStorage.setItem("target", target);
+  11 |     router.push("/result");
+  12 |   };
+
+Expected ',', got ':'
+[00:01:50.933] Browser ERROR   ./today_excuse/app/generate/page.jsx:9:30
+Parsing ecmascript source code failed
+   7 |   const router = useRouter();
+   8 |
+>  9 |   const handleClick = (target: string) => {
+     |                              ^
+  10 |     localStorage.setItem("target", target);
+  11 |     router.push("/result");
+  12 |   };
+
+Expected ',', got ':'
+[00:01:50.937] Server  ERROR   ⨯ ./today_excuse/app/generate/page.jsx:9:30
+Parsing ecmascript source code failed
+   7 |   const router = useRouter();
+   8 |
+>  9 |   const handleClick = (target: string) => {
+     |                              ^
+  10 |     localStorage.setItem("target", target);
+  11 |     router.push("/result");
+  12 |   };
+
+Expected ',', got ':'
+
+
+[00:01:51.044] Browser ERROR   uncaughtError: Error: ./today_excuse/app/generate/page.jsx:9:30
+Parsing ecmascript source code failed
+   7 |   const router = useRouter();
+   8 |
+>  9 |   const handleClick = (target: string) => {
+     |                              ^
+  10 |     localStorage.setItem("target", target);
+  11 |     router.push("/result");
+  12 |   };
+
+Expected ',', got ':'
+
+
+[00:01:51.194] Browser ERROR   ./today_excuse/app/generate/page.jsx:9:30
+Parsing ecmascript source code failed
+   7 |   const router = useRouter();
+   8 |
+>  9 |   const handleClick = (target: string) => {
+     |                              ^
+  10 |     localStorage.setItem("target", target);
+  11 |     router.push("/result");
+  12 |   };
+
+Expected ',', got ':'
+[00:01:51.194] Browser ERROR   ./today_excuse/app/generate/page.jsx:9:30
+Parsing ecmascript source code failed
+   7 |   const router = useRouter();
+   8 |
+>  9 |   const handleClick = (target: string) => {
+     |                              ^
+  10 |     localStorage.setItem("target", target);
+  11 |     router.push("/result");
+  12 |   };
+
+Expected ',', got ':'
+[00:02:04.268] Browser ERROR   ./today_excuse/app/generate/page.jsx:9:30
+Parsing ecmascript source code failed
+   7 |   const router = useRouter();
+   8 |
+>  9 |   const handleClick = (target: string) => {
+     |                              ^
+  10 |     localStorage.setItem("target", target);
+  11 |     router.push("/result");
+  12 |   };
+
+Expected ',', got ':'
+[00:03:31.220] Server  LOG     ✓ Compiled in 262ms
+[00:21:39.130] Server  LOG     ✓ Compiled in 69ms
+[00:22:24.842] Server  LOG     ✓ Compiled in 25ms
+[00:23:31.003] Server  LOG     ✓ Compiled in 31ms
+[00:25:51.951] Server  LOG     ✓ Compiled in 35ms
+[00:28:05.363] Server  LOG     ✓ Compiled in 84ms
+[00:30:52.554] Server  LOG     ✓ Compiled in 34ms
+[00:34:12.192] Server  LOG     ✓ Compiled in 103ms
+[00:34:51.101] Server  LOG     ✓ Compiled in 32ms
+[00:36:45.586] Server  LOG     ✓ Compiled in 41ms
+[00:36:53.837] Server  LOG     ✓ Compiled in 196ms
+[00:36:54.048] Browser ERROR   Failed to fetch RSC payload for http://localhost:3000/result. Falling back to browser navigation. {}
+[00:36:54.048] Browser ERROR   Failed to fetch RSC payload for http://localhost:3000/result. Falling back to browser navigation. {}
+[00:36:54.048] Browser ERROR   Failed to fetch RSC payload for http://localhost:3000/result. Falling back to browser navigation. {}
+[00:36:54.048] Browser ERROR   Failed to fetch RSC payload for http://localhost:3000/result. Falling back to browser navigation. {}
+[00:37:37.852] Server  LOG     ✓ Compiled in 40ms
+[00:37:56.130] Server  LOG     ✓ Compiled in 12ms
+[00:38:17.312] Server  LOG     ✓ Compiled in 18ms
+[00:38:24.593] Server  LOG     ✓ Compiled in 13ms
+[00:40:18.604] Server  LOG     ✓ Compiled in 140ms
+[00:40:18.888] Browser ERROR   Failed to fetch RSC payload for http://localhost:3000/result. Falling back to browser navigation. {}
+[00:40:18.888] Browser ERROR   Failed to fetch RSC payload for http://localhost:3000/result. Falling back to browser navigation. {}
+[00:40:18.888] Browser ERROR   Failed to fetch RSC payload for http://localhost:3000/result. Falling back to browser navigation. {}
+[00:40:18.888] Browser ERROR   Failed to fetch RSC payload for http://localhost:3000/result. Falling back to browser navigation. {}
+[00:40:32.099] Server  LOG     ✓ Compiled in 24ms
+[00:49:56.004] Server  LOG     ✓ Compiled in 105ms
+[00:50:18.496] Server  LOG     ✓ Compiled in 29ms
+[00:54:06.992] Server  LOG     ✓ Compiled in 52ms
+[00:54:22.521] Server  LOG     ✓ Compiled in 38ms
+[01:00:21.934] Server  LOG     ✓ Compiled in 122ms
+[01:00:22.132] Browser ERROR   Failed to fetch RSC payload for http://localhost:3000/result. Falling back to browser navigation. {}
+[01:00:22.132] Browser ERROR   Failed to fetch RSC payload for http://localhost:3000/result. Falling back to browser navigation. {}
+[01:00:22.132] Browser ERROR   Failed to fetch RSC payload for http://localhost:3000/result. Falling back to browser navigation. {}
+[01:00:22.132] Browser ERROR   Failed to fetch RSC payload for http://localhost:3000/result. Falling back to browser navigation. {}
+[01:00:42.602] Browser ERROR   ./today_excuse/app/page.jsx:1:10
+Ecmascript file had an error
+> 1 | import { useRouter } from "next/navigation";
+    |          ^^^^^^^^^
+  2 |
+  3 | export default function Home() {
+  4 |   const router = useRouter();
+
+You're importing a component that needs `useRouter`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[01:00:54.535] Server  LOG     ✓ Compiled in 54ms
+[01:00:54.738] Browser ERROR   ./today_excuse/app/page.jsx:1:10
+Ecmascript file had an error
+> 1 | import { useRouter } from "next/navigation";
+    |          ^^^^^^^^^
+  2 |
+  3 | export default function Home() {
+  4 |   const router = useRouter();
+
+You're importing a component that needs `useRouter`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[01:01:06.174] Server  LOG     ✓ Compiled in 18ms
+[01:01:06.324] Browser ERROR   ./today_excuse/app/page.jsx:1:10
+Ecmascript file had an error
+> 1 | import { useRouter } from "next/navigation";
+    |          ^^^^^^^^^
+  2 |
+  3 | export default function Home() {
+  4 |   const router = useRouter();
+
+You're importing a component that needs `useRouter`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[01:01:13.293] Browser ERROR   uncaughtError: Error: ./today_excuse/app/page.jsx:1:10
+Ecmascript file had an error
+> 1 | import { useRouter } from "next/navigation";
+    |          ^^^^^^^^^
+  2 |
+  3 | export default function Home() {
+  4 |   const router = useRouter();
+
+You're importing a component that needs `useRouter`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+
+
+
+
+[01:01:13.445] Browser ERROR   ./today_excuse/app/page.jsx:1:10
+Ecmascript file had an error
+> 1 | import { useRouter } from "next/navigation";
+    |          ^^^^^^^^^
+  2 |
+  3 | export default function Home() {
+  4 |   const router = useRouter();
+
+You're importing a component that needs `useRouter`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[01:01:13.445] Browser ERROR   ./today_excuse/app/page.jsx:1:10
+Ecmascript file had an error
+> 1 | import { useRouter } from "next/navigation";
+    |          ^^^^^^^^^
+  2 |
+  3 | export default function Home() {
+  4 |   const router = useRouter();
+
+You're importing a component that needs `useRouter`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
+
+ Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
+[01:02:00.039] Server  LOG     ✓ Compiled in 79ms
+[01:06:15.440] Server  LOG     ✓ Compiled in 109ms
+[01:07:29.662] Server  LOG     ✓ Compiled in 22ms

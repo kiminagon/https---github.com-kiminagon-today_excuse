@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///Users/kiminagon/today_excuse/app/components/GenerateButton.jsx"],"sourcesContent":["// app/components/GenerateButton.tsx\nimport Link from \"next/link\";\n\nexport default function GenerateButton() {\n  return (\n    <Link href=\"/generate\">\n      <button>言い訳を生成する</button>\n    </Link>\n  );\n}\n"],"names":[],"mappings":";;;;;AAAA,oCAAoC;AACpC;;;AAEe,SAAS;IACtB,qBACE,8PAAC,0MAAI;QAAC,MAAK;kBACT,cAAA,8PAAC;sBAAO;;;;;;;;;;;AAGd"}},
+    {"offset": {"line": 43, "column": 0}, "map": {"version":3,"sources":["file:///Users/kiminagon/today_excuse/app/page.jsx"],"sourcesContent":["// app/page.tsx\nimport GenerateButton from \"./components/GenerateButton\";\n\nexport default function Home() {\n  return (\n    <section className=\"container\">\n      <h1>今日の言い訳</h1>\n      <p className=\"subtitle\">\n        今日できなかったことには、だいたい理由がある。\n      </p>\n      <GenerateButton />\n    </section>\n  );\n}\n"],"names":[],"mappings":";;;;;AAAA,eAAe;AACf;;;AAEe,SAAS;IACtB,qBACE,8PAAC;QAAQ,WAAU;;0BACjB,8PAAC;0BAAG;;;;;;0BACJ,8PAAC;gBAAE,WAAU;0BAAW;;;;;;0BAGxB,8PAAC,+JAAc;;;;;;;;;;;AAGrB"}}]
+}
